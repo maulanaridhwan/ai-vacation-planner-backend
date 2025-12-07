@@ -1,0 +1,10 @@
+fastapi>=0.100.0
+uvicorn[standard]==0.22.0
+python-dotenv==1.0.0
+
+pydantic>=2.7.4
+
+langchain>=0.0.279
+langchain-core
+langchain-google-genai
+langchain-experimental

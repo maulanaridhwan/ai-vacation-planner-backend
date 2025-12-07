@@ -1,0 +1,24 @@
+{
+  "options": ["beach", "culture", "food", "adventure", "nature", "shopping"],
+  "mapping": {
+    "beach": ["Bali", "Lisbon", "Miami", "Sydney"],
+    "culture": ["Paris", "Rome", "Athens", "Istanbul"],
+    "food": ["Tokyo", "Bangkok", "Singapore", "Barcelona"],
+    "adventure": ["Cusco", "Wellington", "Reykjavik", "Nepal"],
+    "nature": ["New Zealand", "Iceland", "Swiss Alps", "Costa Rica"],
+    "shopping": ["Dubai", "Singapore", "Tokyo", "Barcelona"]
+  },
+  "labels": {
+    "culture": "Museum"
+  },
+  "aliases": {
+    "museum": "culture"
+  },
+  "recommended_preferences": {
+    "culture_food": "Paris",
+    "beach_nature": "Bali",
+    "adventure_nature": "New Zealand",
+    "food_culture": "Tokyo",
+    "beach_shopping": "Dubai"
+  }
+}
